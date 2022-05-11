@@ -1,0 +1,1 @@
+Ici sera noté les étapes utilisées pour l'hébergement et le back-end (bdd, api?)
