@@ -15,7 +15,7 @@ Voici la liste des ressources utilisées pour la création de cette application 
 
 - [Tuto Laravel](https://youtube.com/playlist?list=PL4cUxeGkcC9hL6aCFKyagrT1RCfVN4w2Q)
 
-## Webographie
+- [Laravel sur serveur](https://devmarketer.io/learn/deploy-laravel-5-app-lemp-stack-ubuntu-nginx/)
 
 #### Informations
 

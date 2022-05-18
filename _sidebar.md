@@ -1,6 +1,6 @@
 - [0. Accueil](https://github.com/Inventive-Telecom-Partners/StockApp/wiki)
 - [1. Spécifications](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/UStories)
-- [2. Choix des technologies](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Tech)
+- [2. Choix des technologies & Méthodo](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Tech)
 - [3. Base de données](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Database)
 - [4. Hébergement](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Host)
 - [5. Sécurité](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Secu)
