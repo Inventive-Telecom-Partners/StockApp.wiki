@@ -7,6 +7,8 @@ Cette solution, bien que relativement facile à faire comprenait 2 problèmes ma
 </ul>
 C'est dans cette optique que j'ai décidé de mettre en place un petit logiciel web intranet de gestion des stocks permettant ainsi aux personnes de l'entreprise d'avoir une meilleur vue et en temps réel de l'état de l'inventaire. J'ai décidé de faire de ce sujet mon sujet de TFE afin de permettre à l'entreprise dans laquelle je travaille de profiter de cette application.
 
+### Navigation dans le wiki
+
 ### Cahier des charges
 
 Afin de mener à bien ce projet et afin de m'organiser dans mon travail, j'ai établi un cahier des charges dont voici les différents points :
