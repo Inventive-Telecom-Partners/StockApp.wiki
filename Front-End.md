@@ -1,1 +1,0 @@
-Ici sera noté les choix réalisés pour le front-end, les logiciels utilisés ainsi que les user stories liées

@@ -8,9 +8,7 @@ Lorsque l'on pense à réaliser un projet, quelque qu'il soit, il est important 
 
 Choix possibles : Javascript, Python, PHP, ...
 
-<ul>
-    <li>Choix final: <b><u>PHP</u></b></li>
-</ul>
+- Choix final: <b><u>PHP</u></b>
 
 <p>J'ai décidé d'utilisé <b>PHP</b> comme language de programmation pour plusieurs raisons :</p>
 <ul>
@@ -20,3 +18,9 @@ Choix possibles : Javascript, Python, PHP, ...
 ### Framework
 
 ## Back-End
+
+### Hébergement
+
+### Base de donnée
+
+## Gestionnaire de version
