@@ -13,16 +13,10 @@ Voici la liste des ressources utilisées pour la création de cette application 
 
 #### Tutoriels
 
-<ul>
-    <li></li>
-    <li></li>
-</ul>
+- [Tuto Laravel](https://youtube.com/playlist?list=PL4cUxeGkcC9hL6aCFKyagrT1RCfVN4w2Q)
 
 ## Webographie
 
-#### Tutoriels
+#### Informations
 
-<ul>
-    <li></li>
-    <li></li>
-</ul>
+- [Choix langage programmation](https://mdf19.com/langages-programmation-developpement-web/)
