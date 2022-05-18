@@ -5,6 +5,6 @@
 - [4. Hébergement](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Host)
 - [5. Sécurité](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Secu)
 - [6. Installation](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Instal)
-- [7. Client](https://github.com/Altiimax/DevWebProject/wiki/Client)
+- [7. Client](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Client)
 - [8. Bibliographie](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Biblio)
-- [9. Conclusion](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Biblio)
+- [9. Conclusion](https://github.com/Inventive-Telecom-Partners/StockApp/wiki/Conclu)
