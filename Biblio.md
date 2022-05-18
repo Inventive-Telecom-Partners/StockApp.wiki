@@ -20,3 +20,5 @@ Voici la liste des ressources utilisées pour la création de cette application 
 #### Informations
 
 - [Choix langage programmation](https://mdf19.com/langages-programmation-developpement-web/)
+- [Choix langage programmation_2](https://fr.acervolima.com/avantages-et-inconvenients-de-php/)
+- [Choix Framework PHP](https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-laravel/)

@@ -45,3 +45,6 @@ Ne pas oublier :
 - Explication des différentes tables et leurs rôles (bdd)
 - Potentiel ajout de la réinitialisation de mdp.
 - Ajout d'une liste des outils utilisés pour entrer les informations (badge, lecteur, scanner, ...)
+- Finir choix Tech BDD
+- Créer les US
+- Mettre en place le template AdminLTE sur Laravel, créer le nom des premières pages
