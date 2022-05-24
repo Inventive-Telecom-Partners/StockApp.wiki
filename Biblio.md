@@ -17,6 +17,8 @@ Voici la liste des ressources utilisées pour la création de cette application 
 
 - [Laravel sur serveur](https://devmarketer.io/learn/deploy-laravel-5-app-lemp-stack-ubuntu-nginx/)
 
+- [Export Excel sur Laravel](https://www.youtube.com/watch?v=VUet2wq22-o)
+
 #### Informations
 
 - [Choix langage programmation](https://mdf19.com/langages-programmation-developpement-web/)
