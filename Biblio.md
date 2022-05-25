@@ -24,3 +24,7 @@ Voici la liste des ressources utilisées pour la création de cette application 
 - [Choix langage programmation](https://mdf19.com/langages-programmation-developpement-web/)
 - [Choix langage programmation_2](https://fr.acervolima.com/avantages-et-inconvenients-de-php/)
 - [Choix Framework PHP](https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-laravel/)
+
+#### Ressources
+
+- [Image In-Out Stock](https://www.chevinfleet.com/fr-fr/learning-zone/lutilisation-dun-logiciel-pour-votre-gestion-dinventaire/)
