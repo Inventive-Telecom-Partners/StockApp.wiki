@@ -22,13 +22,13 @@ Choix possibles : Javascript, Python, PHP, ...
 
 - Choix final: <b><u>PHP</u></b>
 
-J'ai décidé d'utilisé <b>PHP</b> comme langage de programmation car ce dernier regroupait, à mon sens, plus de points positifs que négatifs (CF tableau ci-dessous).
+J'ai décidé d'utiliser <b>PHP</b> comme langage de programmation car ce dernier regroupait, à mon sens, plus de points positifs que négatifs (CF tableau ci-dessous).
 
 |Pour|Contre|
 |:--:|:--:|
-|<ul><li> C'est le langage de programmation le plus utilisé pour la création d'application web encore aujourd'hui! </li><li> C'est le langage de développement web à partir duquel sont construis la plupart des CMS (Wordpress, Joomla, Prestashop, ...). </li><li> Ce langage est présent depuis longtemps et à eu le temps de murir et de perfectionner mais aussi d'acquérir une grande communauté (facilité de trouver des tutoriels). </li><li> Il y a la possibilité d'utilisé PHPmyAdmin pour administrer sa propre base de donnée depuis l'interface web, ce qui permet de centralisé les implémentation dans le browser. </li><li> PHP dispose de plusieurs frameworks faciles à prendre en main (dont celui choisi ici : Laravel). </li><li> Open source et gratuit. </li><li> Facile à prendre en main. </li><li> Il y a beaucoup de ressources disponible en PHP (librairies, templates, ...) </li></ul>|<ul><li> Il ne convient pas aux applications web de grande envergure basées sur le contenu. </li><li> Il existe d'autres langage de programmation web plus récent et qui commence à devenir populaire. </li><li> Certains site font état d'une sécurité moins accrues en PHP. </li><li> Il n'est pas le langage le plus performant. </li></ul>|
+|<ul><li> C'est le langage de programmation le plus utilisé pour la création d'application web encore aujourd'hui! </li><li> C'est le langage de développement web à partir duquel sont construit la plupart des CMS (Wordpress, Joomla, Prestashop, ...). </li><li> Ce langage est présent depuis longtemps et a eu le temps de murir et de perfectionner mais aussi d'acquérir une grande communauté (facilité de trouver des tutoriels). </li><li> Il y a la possibilité d'utiliser PHPmyAdmin pour administrer sa propre base de données depuis l'interface web, ce qui permet de centraliser les implémentations dans le browser. </li><li> PHP dispose de plusieurs frameworks faciles à prendre en main (dont celui choisi ici : Laravel). </li><li> Open source et gratuit. </li><li> Facile à prendre en main. </li><li> Il y a beaucoup de ressources disponibles en PHP (librairies, templates, ...) </li></ul>|<ul><li> Il ne convient pas aux applications web de grande envergure basées sur le contenu. </li><li> Il existe d'autres langage de programmation web plus récent et qui commence à devenir populaire. </li><li> Certains sites font état d'une sécurité moins accrues en PHP. </li><li> Il n'est pas le langage le plus performant. </li></ul>|
 
-Au vu de ce tableau, les inconvénients trouvés ne justifie pas un autre choix de langage de programmation si ce n'est l'aspect sécurité (dans un premier temps et peut-être tout au long de la vie de l'application, celle-ci ne sera accessible qu'en interne).
+Au vu de ce tableau, les inconvénients trouvés ne justifient pas un autre choix de langage de programmation si ce n'est l'aspect sécurité (dans un premier temps et peut-être tout au long de la vie de l'application, celle-ci ne sera accessible qu'en interne).
 Outre les aspects plus techniques et après réflexion et analyse, j'ai été convaincu par l'idée d'apprendre un nouveau langage de programmation web afin d'étoffer mes connaissances et ai été surpris par la quantité de ressources disponibles à cet effet.
 
 ### Framework
@@ -41,9 +41,9 @@ J'ai décidé d'utilisé <b>Laravel</b> comme framework PHP car ce dernier regro
 
 |Pour|Contre|
 |:--:|:--:|
-|<ul><li> Architecture MVC permettant une lisibilité accrue et une structure homogène au code. Bonne répartition des rôles de chaque parties du code. </li><li> Utilise les dernières fonctionnalités de PHP. </li><li> Plusieurs services déjà intégrés et prêt à être configuré (mail, authentification, phpmyadmin, migrations, ...) </li><li> Outil intégré pour la ligne de commande : artisan. </li><li> Documentation très bien fichues et pléthore de tutoriels en tout genre. </li><li> Routage intelligent. </li><li> Facile à prendre en main. </li></ul>|<ul><li> Ne prends pas en charge built-in des fonctions de paiement. </li><li> N'est pas optimal pour les applications mobiles. </li><li> Certaines mise à niveau peuvent poser souci. </li></ul>|
+|<ul><li> Architecture MVC permettant une lisibilité accrue et une structure homogène au code. Bonne répartition des rôles de chaque parties du code. </li><li> Utilise les dernières fonctionnalités de PHP. </li><li> Plusieurs services déjà intégrés et prêt à être configuré (mail, authentification, phpmyadmin, migrations, ...) </li><li> Outil intégré pour la ligne de commande : artisan. </li><li> Documentation très bien fichues et pléthore de tutoriels en tout genre. </li><li> Routage intelligent. </li><li> Facile à prendre en main. </li></ul>|<ul><li> Ne prends pas en charge built-in des fonctions de paiement. </li><li> N'est pas optimal pour les applications mobiles. </li><li> Certaines mises à niveau peuvent poser souci. </li></ul>|
 
-Au vu de ce tableau, les inconvénients trouvés ne justifie pas un autre choix de framework si ce n'est l'aspect des mise-à-jour (malheureusement il semblerait que ce soit un problème inhérent aux frameworks PHP).
+Au vu de ce tableau, les inconvénients trouvés ne justifient pas un autre choix de framework si ce n'est l'aspect des mise-à-jour (malheureusement il semblerait que ce soit un problème inhérent aux frameworks PHP).
 Outre les aspects plus techniques et après réflexion et analyse, j'ai été séduit aussi par l'architecture MVC que j'affectionne tout particulièrement.
 
 ## Back-End
@@ -53,7 +53,7 @@ Pour ce qui est de l'hébergement, deux possibilités s'offrent à moi :
 - (1) L'application est en ligne et est disponible en dehors du réseau interne.
 - (2) L'application est en interne et n'est disponible que depuis l'intérieur du réseau.
 
-(1) Pour la première possibilté, je choisi d'utiliser Hostinger tout bonnement et simplement car je possède un compte chez cet hébergeur et qu'aucun frais supplémentaire ne me sera demandé afin d'héberger cet application web. J'avais au préalable choisi HerokuApp mais j'ai été récemment déçus de l'hébergement, le déploiement automatique via github ne se passant plus du tout bien.
+(1) Pour la première possibilité, je choisi d'utiliser Hostinger tout bonnement et simplement car je possède un compte chez cet hébergeur et qu'aucun frais supplémentaire ne me sera demandé afin d'héberger cet application web. J'avais au préalable choisi HerokuApp mais j'ai été récemment déçus de l'hébergement, le déploiement automatique via github ne se passant plus du tout bien.
 
 (2) Pour la deuxième possibilité, je choisi d'héberger mon serveur avec les instructions interne à la boite et me plis donc aux exigences du client en terme d'hébergement.
 

@@ -5,7 +5,7 @@ Voici la liste des ressources utilisées pour la création de cette application 
 ## Bibiliographie
 
 <ul>
-    <li>Cours de l'Ephec (principalement sur les Bases de données</li>
+    <li>Cours de l'Ephec </li>
     <li>...</li>
 </ul>
 
@@ -24,7 +24,11 @@ Voici la liste des ressources utilisées pour la création de cette application 
 - [Choix langage programmation](https://mdf19.com/langages-programmation-developpement-web/)
 - [Choix langage programmation_2](https://fr.acervolima.com/avantages-et-inconvenients-de-php/)
 - [Choix Framework PHP](https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-laravel/)
+- [Choix Base de données](https://mariadb.com/resources/blog/why-should-you-migrate-from-mysql-to-mariadb/#:~:text=First%20and%20foremost%2C%20MariaDB%20offers,large%20organizations%20and%20corporate%20users.)
+- [Choix Base de données_2](https://www.a2hosting.com/blog/mariadb-vs-mysql/)
 
 #### Ressources
 
 - [Image In-Out Stock](https://www.chevinfleet.com/fr-fr/learning-zone/lutilisation-dun-logiciel-pour-votre-gestion-dinventaire/)
+
+- [Méthodologie Scrum expliqué](https://www.planzone.fr/blog/quest-ce-que-la-methodologie-scrum)

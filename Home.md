@@ -36,17 +36,15 @@ Afin de mener à bien ce projet et afin de m'organiser dans mon travail, j'ai é
 
 Ne pas oublier :
 
-- Ajout d'un diagramme des pages frontend et des liens quand on click sur une page (tu click sur une page ==> va vers tel page depuis la tu click et ==> va vers tel page) En gros, diagramme montrans les relations de chaques pages.
+- Ajout d'un diagramme des pages frontend et des liens quand on click sur une page (tu click sur une page ==> va vers tel page depuis la tu click et ==> va vers tel page) En gros, diagramme montrants les relations de chaques pages.
 - Descriptif de chaque pages avec leurs utilités (d'abord gros schéma puis chaque page décrite)
 - Mettre les esquisses de pages potentiellement aussi pour montrer ce qui a été fait en terme de design au départ.
 - Ajout des informations concernant la législation sur les stocks (afin de voir ce qui pourrait être amélioré et la recherche préalable effectuer)
-- Télécharger d'abord toutes les données et ensuite les traiter (pas faire au cas par cas => privilégie la performance à la sécurité car pas )
+- Télécharger d'abord toutes les données et ensuite les traiter (pas faire au cas par cas => privilégie la performance à la sécurité car pas ) => finalement NON
 - Hébergement soit sur Hostinger (pro) soit sur notre propres serveur (soluce final si le temps)
 - Se renseigner sur comment mettre en place la lecture d'un tag afin d'en récupérer juste les infos et savoir identifier le tag par rapport aux autres.
-- Ajout d'une photo représentant la méthodologie scrum!
 - Explication des différentes tables et leurs rôles (bdd)
 - Potentiel ajout de la réinitialisation de mdp.
 - Ajout d'une liste des outils utilisés pour entrer les informations (badge, lecteur, scanner, ...)
 - Finir choix Tech BDD
 - Créer les US
-- Mettre en place le template AdminLTE sur Laravel, créer le nom des premières pages
